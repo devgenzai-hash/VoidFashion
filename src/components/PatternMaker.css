@@ -1,0 +1,227 @@
+.pattern-maker {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  background: var(--color-pearl);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+}
+
+.pattern-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.pattern-tabs {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.pattern-tab {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  background: var(--color-white);
+  color: var(--color-graphite);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.pattern-tab:hover {
+  background: var(--color-champagne);
+}
+
+.pattern-tab.active {
+  background: var(--color-midnight);
+  color: var(--color-white);
+}
+
+.pattern-options {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.pattern-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 0.8rem;
+  color: var(--color-graphite);
+  cursor: pointer;
+}
+
+.pattern-toggle input {
+  accent-color: var(--color-crimson);
+}
+
+.zoom-control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background: var(--color-white);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.zoom-control button {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-graphite);
+  cursor: pointer;
+}
+
+.zoom-control button:hover {
+  background: var(--color-pearl);
+}
+
+.zoom-control span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  min-width: 40px;
+  text-align: center;
+}
+
+.pattern-workspace {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: var(--space-lg);
+}
+
+@media (max-width: 900px) {
+  .pattern-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pattern-svg-container {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transform-origin: top left;
+  transition: transform var(--transition-fast);
+}
+
+.pattern-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pattern-point {
+  transition: r var(--transition-fast);
+}
+
+.pattern-point:hover {
+  r: 6;
+  fill: var(--color-crimson) !important;
+}
+
+.pattern-instructions {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.pattern-instructions h4 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+}
+
+.instruction-hint {
+  font-size: 0.8rem;
+  color: var(--color-smoke);
+  margin-bottom: var(--space-md);
+  font-style: italic;
+}
+
+.instruction-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.instruction-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  color: var(--color-graphite);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.instruction-step:hover {
+  background: var(--color-pearl);
+}
+
+.instruction-step.active {
+  background: rgba(233, 69, 96, 0.08);
+  color: var(--color-midnight);
+  font-weight: 500;
+}
+
+.instruction-step.completed {
+  color: var(--color-success);
+}
+
+.step-number {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  background: var(--color-pearl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.instruction-step.active .step-number {
+  background: var(--color-crimson);
+  color: white;
+}
+
+.instruction-step.completed .step-number {
+  background: var(--color-success);
+  color: white;
+}
+
+.point-info {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-pearl);
+  border-radius: var(--radius-md);
+}
+
+.point-info h5 {
+  font-size: 0.8rem;
+  color: var(--color-crimson);
+  margin-bottom: var(--space-xs);
+}
+
+.point-info p {
+  font-size: 0.85rem;
+}
+
+.point-coords {
+  font-family: var(--font-mono);
+  font-size: 0.8rem !important;
+  color: var(--color-smoke) !important;
+}

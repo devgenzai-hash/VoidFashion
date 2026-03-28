@@ -1,0 +1,138 @@
+.studio-page {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: calc(100vh - var(--navbar-height));
+}
+
+@media (max-width: 900px) {
+  .studio-page {
+    grid-template-columns: 1fr;
+  }
+}
+
+.studio-sidebar {
+  background: var(--color-white);
+  border-right: 1px solid var(--color-pearl);
+  padding: var(--space-lg);
+  overflow-y: auto;
+  position: sticky;
+  top: var(--navbar-height);
+  height: calc(100vh - var(--navbar-height));
+}
+
+@media (max-width: 900px) {
+  .studio-sidebar {
+    position: static;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--color-pearl);
+  }
+
+  .sidebar-tools {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: var(--space-xs) !important;
+  }
+
+  .sidebar-tool {
+    flex-direction: row !important;
+    padding: 0.5rem 0.75rem !important;
+  }
+
+  .st-desc {
+    display: none !important;
+  }
+}
+
+.sidebar-header {
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-pearl);
+}
+
+.sidebar-header h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.sidebar-header p {
+  font-size: 0.8rem;
+  color: var(--color-smoke);
+}
+
+.sidebar-tools {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.sidebar-tool {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar-tool:hover {
+  background: var(--color-pearl);
+}
+
+.sidebar-tool.active {
+  background: var(--color-midnight);
+}
+
+.sidebar-tool.active .st-name {
+  color: var(--color-white);
+}
+
+.sidebar-tool.active .st-desc {
+  color: var(--color-silver);
+}
+
+.st-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.st-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.st-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.st-desc {
+  font-size: 0.75rem;
+  color: var(--color-smoke);
+}
+
+.studio-workspace {
+  padding: var(--space-xl);
+  overflow-y: auto;
+}
+
+.workspace-header {
+  margin-bottom: var(--space-xl);
+}
+
+.workspace-header h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+}
+
+.workspace-header p {
+  color: var(--color-smoke);
+}
+
+.workspace-content {
+  max-width: 1100px;
+}

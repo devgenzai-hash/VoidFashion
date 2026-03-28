@@ -1,0 +1,150 @@
+.curriculum-page {
+  padding-bottom: var(--space-4xl);
+}
+
+.curriculum-hero {
+  background: linear-gradient(135deg, var(--color-midnight), var(--color-deep));
+  padding: var(--space-4xl) 0 var(--space-3xl);
+  text-align: center;
+}
+
+.curriculum-hero h1 {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.curriculum-hero p {
+  color: var(--color-silver);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.curriculum-content {
+  margin-top: calc(-1 * var(--space-xl));
+}
+
+.level-section {
+  margin-bottom: var(--space-3xl);
+}
+
+.level-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  margin-bottom: var(--space-xl);
+  border-left: 4px solid var(--level-color);
+}
+
+.level-icon {
+  font-size: 3rem;
+}
+
+.level-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.level-info p {
+  font-size: 0.9rem;
+  color: var(--color-smoke);
+  margin-bottom: var(--space-sm);
+}
+
+.level-progress-text {
+  font-size: 0.8rem;
+  color: var(--color-smoke);
+}
+
+.level-modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--space-lg);
+}
+
+.module-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+}
+
+.module-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.module-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-md);
+}
+
+.module-card-icon {
+  font-size: 2.5rem;
+}
+
+.module-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.module-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-gold);
+  font-weight: 500;
+  margin-bottom: var(--space-sm);
+}
+
+.module-description {
+  font-size: 0.85rem;
+  color: var(--color-graphite);
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+  flex: 1;
+}
+
+.module-card-meta {
+  display: flex;
+  gap: var(--space-lg);
+  font-size: 0.8rem;
+  color: var(--color-smoke);
+  margin-bottom: var(--space-md);
+}
+
+.module-card-progress {
+  margin-bottom: var(--space-md);
+}
+
+.module-card-progress span {
+  font-size: 0.75rem;
+  color: var(--color-smoke);
+  margin-top: 4px;
+  display: block;
+}
+
+.module-card-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topic-chip {
+  font-size: 0.75rem;
+  color: var(--color-graphite);
+  padding: 2px 0;
+}
+
+@media (max-width: 768px) {
+  .level-modules {
+    grid-template-columns: 1fr;
+  }
+}

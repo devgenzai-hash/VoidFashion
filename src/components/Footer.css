@@ -1,0 +1,101 @@
+.footer {
+  background: var(--color-midnight);
+  color: var(--color-silver);
+  padding: var(--space-4xl) 0 var(--space-xl);
+  margin-top: var(--space-4xl);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-2xl);
+}
+
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+.footer-brand .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.footer-brand .brand-icon {
+  font-size: 1.5rem;
+  color: var(--color-crimson);
+}
+
+.footer-brand .brand-void {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: var(--color-white);
+  display: block;
+  line-height: 1;
+}
+
+.footer-brand .brand-fashion {
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  color: var(--color-crimson);
+  text-transform: uppercase;
+  display: block;
+}
+
+.footer-brand p {
+  font-size: 0.85rem;
+  color: var(--color-smoke);
+  line-height: 1.7;
+}
+
+.footer-section h4 {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-md);
+}
+
+.footer-section a {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--color-smoke);
+  padding: 4px 0;
+  transition: color var(--transition-fast);
+}
+
+.footer-section a:hover {
+  color: var(--color-crimson);
+}
+
+.footer-bottom {
+  padding-top: var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.footer-bottom p {
+  font-size: 0.8rem;
+  color: var(--color-smoke);
+}
+
+.footer-tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--color-gold) !important;
+}
